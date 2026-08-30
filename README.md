@@ -130,16 +130,9 @@ This runs the pipeline against known test cases (e.g., a strong match and a clea
 
 ---
 
-## Example Output
+## Real Example Output
 
-```json
-{
-  "match_score": 78,
-  "matched_skills": ["SQL", "Power BI", "Python", "Data Modeling"],
-  "missing_skills": ["Kafka", "Azure Synapse"],
-  "reasoning": "The candidate meets most required skills, including strong SQL and BI experience. Two required skills (Kafka, Azure Synapse) are missing, which slightly lowers the score, but the strength of the matched required skills keeps the overall fit high."
-}
-```
+![Real example output](docs/Ex_output.png)
 
 ---
 
